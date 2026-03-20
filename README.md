@@ -258,8 +258,8 @@ CALCULATE(
 
 ## 🙋 Author
 
-**MEINE**
-- GitHub: [@yourusername](https://github.com/yourusername)
+**ADAEZE DIKE**
+- GitHub: [@adaezedike](https://github.com/adaezedike)
 
 ---
 
